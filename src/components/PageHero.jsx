@@ -12,7 +12,7 @@ export default function PageHero({
 }) {
   return (
     <section className="page-hero">
-      <div className="shell page-hero-grid">
+      <div className={`shell page-hero-grid${image ? '' : ' no-media'}`}>
         <div className="page-hero-inner">
           <p className="eyebrow">{eyebrow}</p>
           <h1>{title}</h1>

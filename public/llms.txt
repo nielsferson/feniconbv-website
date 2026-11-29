@@ -8,6 +8,7 @@
 - [Power Platform Consulting & Governance](https://fenicon.be/power-platform/): Business applications and automation with Power Apps, Power Automate and Dataverse, with architecture and governance built in from the start.
 - [Microsoft 365 Workplace Consulting](https://fenicon.be/microsoft-365/): A modern, governed workplace around Teams, SharePoint, OneDrive and Microsoft 365 that supports both users and IT.
 - [Automation & Microsoft Graph Integration](https://fenicon.be/automation/): PowerShell, Microsoft Graph and API-driven automation to make administration and business processes faster and easier to govern.
+- [AI Workshops](https://fenicon.be/ai-workshops/): Hands-on, role-relevant workshops that build knowledge, skills and confidence with Microsoft AI, Copilot and related solutions.
 
 ## More
 
