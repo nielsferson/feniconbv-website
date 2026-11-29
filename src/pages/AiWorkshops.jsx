@@ -13,13 +13,23 @@ const levels = [
     workshops: [
       {
         title: 'AI at work',
-        description: 'Use AI confidently in everyday work.',
+        description: 'A hands-on introduction to using AI safely and effectively in daily tasks.',
+        points: [
+          "What AI can (and can't) do well",
+          'Writing better prompts for everyday tasks',
+          'Using AI responsibly with company data',
+        ],
         icon: '/images/icons/workshop-ai-at-work.png',
         iconAlt: 'Robot with a briefcase',
       },
       {
         title: 'Microsoft 365 Copilot Chat',
-        description: 'Turn prompts into useful work results.',
+        description: 'Learn to turn everyday prompts into useful, polished work results.',
+        points: [
+          'Prompting techniques for real work scenarios',
+          'Using Copilot Chat across Word, Excel, Outlook and Teams',
+          'Turning Copilot output into finished, usable work',
+        ],
         icon: '/images/icons/workshop-copilot-chat.png',
         iconAlt: 'Microsoft Copilot logo',
       },
@@ -33,13 +43,24 @@ const levels = [
     workshops: [
       {
         title: 'Standard harness',
-        description: 'Build and configure agents in Copilot Studio.',
+        description: "Build and configure your first agent using Copilot Studio's standard, low-code building experience.",
+        points: [
+          'Designing a Copilot Studio agent from scratch',
+          'Connecting topics, triggers and actions',
+          'Testing and publishing your first agent',
+        ],
         icon: '/images/icons/workshop-copilot-studio.png',
         iconAlt: 'Copilot Studio logo',
       },
       {
         title: 'GitHub Copilot-harness',
-        description: 'Build and configure agents in Copilot Studio.',
+        description: 'Build and configure advanced AI agents using the Microsoft Copilot harness in Copilot Studio.',
+        points: [
+          'Configuring advanced reasoning and multi-step orchestration',
+          'Extending agents with skills, tools and code execution',
+          'Building intelligent agents for complex business processes',
+          'Understanding Copilot Credits, consumption and cost management',
+        ],
         icon: '/images/icons/workshop-copilot-studio.png',
         iconAlt: 'Copilot Studio logo',
       },
@@ -52,7 +73,13 @@ const levels = [
     workshops: [
       {
         title: 'Copilot governance for IT professionals',
-        description: 'Set clear guardrails for secure, well-managed Copilot and AI use.',
+        description: 'Learn how to securely govern, manage and monitor Microsoft Copilot and AI agents across your organization.',
+        points: [
+          'Managing licensing, identities, permissions and data access',
+          'Implementing security guardrails, DLP and sensitivity labels',
+          'Establishing AI agent governance and lifecycle management',
+          'Monitoring adoption, usage and Copilot Credits consumption',
+        ],
         icon: '/images/icons/workshop-governance.png',
         iconAlt: 'Shield with people',
       },
@@ -70,6 +97,7 @@ export default function AiWorkshops() {
         eyebrow="FENICON · LEARNING & ADOPTION"
         title={<>AI <span>Workshops</span></>}
         intro="Practical workshops for every stage of your AI journey."
+        ctaLabel="Contact us for prices"
       />
 
       <section className="section">
@@ -110,6 +138,11 @@ export default function AiWorkshops() {
                             <div>
                               <h4>{w.title}</h4>
                               <p>{w.description}</p>
+                              {w.points && (
+                                <ul className="workshop-points">
+                                  {w.points.map(point => <li key={point}>{point}</li>)}
+                                </ul>
+                              )}
                             </div>
                           </article>
                         ))}
