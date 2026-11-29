@@ -6,6 +6,7 @@ const items = [
   ['/', 'Home'],
   ['/services/', 'Services'],
   ['/copilot/', 'Copilot & AI'],
+  ['/ai-workshops/', 'AI Workshops'],
   ['/power-platform/', 'Power Platform'],
   ['/about/', 'About'],
   ['/insights/', 'Insights'],

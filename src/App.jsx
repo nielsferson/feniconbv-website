@@ -3,6 +3,7 @@ import Layout from './components/Layout'
 import Home from './pages/Home'
 import Services from './pages/Services'
 import Copilot from './pages/Copilot'
+import AiWorkshops from './pages/AiWorkshops'
 import Microsoft365 from './pages/Microsoft365'
 import PowerPlatform from './pages/PowerPlatform'
 import Automation from './pages/Automation'
@@ -18,6 +19,7 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/services/" element={<Services />} />
         <Route path="/copilot/" element={<Copilot />} />
+        <Route path="/ai-workshops/" element={<AiWorkshops />} />
         <Route path="/microsoft-365/" element={<Microsoft365 />} />
         <Route path="/power-platform/" element={<PowerPlatform />} />
         <Route path="/automation/" element={<Automation />} />

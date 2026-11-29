@@ -19,6 +19,12 @@ export const pageMeta = {
     description: 'From readiness and governance to Copilot Studio agents, FENICON helps Belgian organizations introduce Microsoft Copilot in a practical, secure and scalable way.',
     image: '/images/copilot/copilot-hero.webp',
   },
+  aiWorkshops: {
+    path: '/ai-workshops/',
+    title: 'AI Workshops',
+    description: 'Hands-on, role-relevant workshops that build knowledge, skills and confidence with Microsoft AI, Copilot and related solutions.',
+    image: '/images/copilot/copilot-hero.webp',
+  },
   microsoft365: {
     path: '/microsoft-365/',
     title: 'Microsoft 365 Workplace Consulting',
