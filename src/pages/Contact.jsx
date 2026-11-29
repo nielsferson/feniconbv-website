@@ -21,7 +21,7 @@ export default function Contact() {
             <article className="contact-card">
               <span><Mail size={22} /></span><h3>Email</h3>
               <p>For consulting requests, projects and general questions.</p>
-              <a href="mailto:niels.ferson@hotmail.com">niels.ferson@hotmail.com</a>
+              <a href="mailto:niels.ferson@fenicon.be">niels.ferson@fenicon.be</a>
             </article>
             <article className="contact-card">
               <span><Linkedin size={22} /></span><h3>LinkedIn</h3>
