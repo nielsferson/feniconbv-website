@@ -7,6 +7,7 @@ export default function PageHero({
   image,
   imageAlt = '',
   showCta = true,
+  ctaLabel = "Let's talk",
   secondaryLabel,
   secondaryTo,
 }) {
@@ -18,7 +19,7 @@ export default function PageHero({
           <h1>{title}</h1>
           <p>{intro}</p>
           <div className="hero-buttons">
-            {showCta && <Link className="button button-primary" to="/contact/">Let's talk</Link>}
+            {showCta && <Link className="button button-primary" to="/contact/">{ctaLabel}</Link>}
             {secondaryLabel && secondaryTo &&
               <Link className="button button-outline" to={secondaryTo}>{secondaryLabel}</Link>
             }
